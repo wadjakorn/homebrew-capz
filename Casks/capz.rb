@@ -1,9 +1,9 @@
 cask "capz" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.23.1"
-  sha256 arm:   "9547624e75a8344bdc99082731cd8cd97ca7d7b37d51a2d9424f3ed65cef529a",
-         intel: "f59adbb61dc07b1cc529f73e3d2fee446cae914a1b868d2e9648c8026a143b84"
+  version "0.24.0"
+  sha256 arm:   "b9d96a2ab2114dce0ce3d53f21546c230d49ab21bee5ab272220a918fe03eb6c",
+         intel: "b2ee6404821e659aec74e93b1136604b17daf616b87c34c9989ac92dc1a0d1cf"
 
   url "https://github.com/wadjakorn/capz/releases/download/v#{version}/capz_#{version}_#{arch}.dmg",
       verified: "github.com/wadjakorn/capz/"
